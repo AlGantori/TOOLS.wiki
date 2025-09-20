@@ -28,7 +28,9 @@
 *** 
 - https://www.amazon.com/Pressure-Washer-Commercial-Driveways-Furniture/dp/B0FHF3S2NB/ref=sr_1_12_sspa?crid=3B4Z79Q0R21XR&dib=eyJ2IjoiMSJ9.ZTqqh-5TWJ6aatUArqyJmDErRAak9XcsQcC0xf12kS22By1uXC0enIe73IkvAcOvR0JiJAMEd5DwppCZte9d_gU45dY9mvTk6CWArv-SFG-5kOUul0u4COE9EgPuhlWELawBenCWqMhgYC_YubX1cTmHzS6bAgbDXZ-ubGOwmRXzQ0OR5GHkqWxcY0aeJ-Cv7OXEpOkLlN1IzeAsCqfn_6Id2anqaG3yEGAtcJ_LhdiKrElZl4nfwjrU4QMZsfVndOSB4FbbYVREyvyHmmipInUhVoMNBd1_P3ur0U_gROY.wfn_DPGihk538WKFrGc2YzJ7HfYjsHy552CbE1OZ680&dib_tag=se&keywords=pressure+washer&qid=1758139106&s=hi&sprefix=pressure+washer,tools,179&sr=1-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1
 
-Amazon.com Gas Pressure Washer, 4200 PSI and 4.0 Max GPM Commercial Gas Power Washer, Spray Gun and Wand, 5 Nozzle Set, for CarsFencesDrivewaysHomesPatiosFurniture Patio, Lawn & Garden
+- Amazon.com Gas Pressure Washer, 4200 PSI and 4.0 Max GPM Commercial Gas Power Washer, Spray Gun and Wand, 5 Nozzle Set, for CarsFencesDrivewaysHomesPatiosFurniture Patio, Lawn & Garden
+
+- **Shipping Fee**
 
 <img alt="image" src="https://github.com/user-attachments/assets/230f4778-b0c1-4d1e-a0c1-7a7edeff022a" />
 
