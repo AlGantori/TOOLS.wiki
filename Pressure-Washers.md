@@ -13,6 +13,13 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/a6d2acf5-fa93-4397-9f52-08be8b0b30b8" />
 
+
+***
+- https://www.homedepot.com/p/DEWALT-4400-PSI-4-0-GPM-Cold-Water-Gas-Pressure-Washer-DXPW61377/327866159
+
+<img width="1500" height="1117" alt="image" src="https://github.com/user-attachments/assets/4e229dbc-3e09-4b60-bfbc-1a5864475366" />
+
+
 *** 
 
 - https://www.homedepot.com/p/DEWALT-4200-PSI-4-0-GPM-Gas-Cold-Water-Pressure-Washer-with-HONDA-GX390-Engine-DXPW60605/304521486?source=shoppingads&locale=en-US&srsltid=AfmBOor1Qgfd9WSaVSVh23MSEKKCyLU2npIDVIi6lYcuAEuMZaSj5vwNk8o
