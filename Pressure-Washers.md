@@ -21,7 +21,7 @@
 
 
 - [(69) DEWALT 4200 PSI 4.0 GPM Direct Drive Pressure Washer Review DXPW4240 - YouTube](https://www.youtube.com/watch?v=1BGUfz07HZk)
-![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
+![image](http://i.ytimg.com/vi/1BGUfz07HZk/sddefault.jpg)
 
 
 
