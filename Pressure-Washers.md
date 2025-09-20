@@ -2,8 +2,8 @@
 
 ## Sizing: Rule of Thumb
 - Every 1 gallon per minute gives you 4" of cleaning surface.
-3 GPM = 12" surface cleaner
-4 GPM = 16"  surface cleaner
+    - 3 GPM = 12" surface cleaner
+    - 4 GPM = 16"  surface cleaner
 - [(72) YouTube](https://www.youtube.com/shorts/qwohP05vuL0)
 
 
@@ -16,10 +16,10 @@
 
 Amazon.com Gas Pressure Washer, 4200 PSI and 4.0 Max GPM Commercial Gas Power Washer, Spray Gun and Wand, 5 Nozzle Set, for CarsFencesDrivewaysHomesPatiosFurniture Patio, Lawn & Garden
 
-<img width="1541" height="1128" alt="image" src="https://github.com/user-attachments/assets/230f4778-b0c1-4d1e-a0c1-7a7edeff022a" />
+<img alt="image" src="https://github.com/user-attachments/assets/230f4778-b0c1-4d1e-a0c1-7a7edeff022a" />
 
 *** 
-- httpswww.amazon.comSIMPSON-Cleaning-90034-Horizontal-PlungerdpB01D4X0CCK
+- [httpswww.amazon.comSIMPSON-Cleaning-90034-Horizontal-PlungerdpB01D4X0CCK](https://www.amazon.com/SIMPSON-Cleaning-90034-Horizontal-Plunger/dp/B01D4X0CCK)
 
 
 <img  alt="image" src="https://github.com/user-attachments/assets/8ffe71cd-7171-474f-aa85-3733a86d5fc7" />
