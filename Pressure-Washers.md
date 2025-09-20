@@ -1,46 +1,4 @@
-<html>
-<head>
-<style>
-    <!--
-    h2  { text-align: left; font-size: 24pt;  font-family:"Arial"; padding-top: 5px; padding-bottom: 5px; 
-                   background-color: #99CCFF }
-    h3  { text-align: left; font-size: 14pt;  font-family:"Arial"; padding-top: 5px; padding-bottom: 5px; 
-                   background-color: #99FFCC }     
-    h1  { text-align: left; font-size: 24pt;  font-family:"Arial"; padding-top: 5px; padding-bottom: 5px; 
-                   background-color: #FFcccc }     
-    h4  { text-align: left; font-size: 12pt;  font-family:"Arial"; padding-top: 4px; padding-bottom: 4px; 
-    background-color: #EEEEEE }                        
-    body         { font-family: Arial; font-size: 12pt }    
-    p.COMMAND { 
-            font-size:20px; background-color:green;  color:#ffffff; }   
-    .CODE {
-            
-            white-space:normal;
-            background-color: #eeeeee;
-            font-size:20px;   
-            padding: 7px 7px 7px 0px;
-            margin: 7px 7px 7px 0px;
-        }  
-    
-    .STAT_FAIL {
-            
-            white-space:normal;
-            background-color: #FFCCCC;
-            font-size:20px;   
-            margin-left:0px; margin-right:7px; margin-top:7px; margin-bottom:7px; padding-left:0px; padding-right:7px; padding-top:7px; padding-bottom:7px
-        }                                        
-    .STAT_OK {
-            
-            white-space:normal;
-            background-color: #CCFF99;
-            font-size:20px;   
-            margin-left:0px; margin-right:7px; margin-top:7px; margin-bottom:7px; padding-left:0px; padding-right:7px; padding-top:7px; padding-bottom:7px
-        }                                        
-    
-    -->
-</style>
-</head>
-<body>
+
 <h1>Pressure Washers</h1>
 20220821 
 <h3>Status</h3>
@@ -109,6 +67,3 @@
 	<li><br>
 &nbsp;</li>
 </ol>
-<p>.END. </p>
-</body>
-</html>
