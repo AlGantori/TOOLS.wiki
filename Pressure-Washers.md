@@ -14,7 +14,16 @@
 <img alt="image" src="https://github.com/user-attachments/assets/a6d2acf5-fa93-4397-9f52-08be8b0b30b8" />
 
 *** 
+
+- https://www.homedepot.com/p/DEWALT-4200-PSI-4-0-GPM-Gas-Cold-Water-Pressure-Washer-with-HONDA-GX390-Engine-DXPW60605/304521486?source=shoppingads&locale=en-US&srsltid=AfmBOor1Qgfd9WSaVSVh23MSEKKCyLU2npIDVIi6lYcuAEuMZaSj5vwNk8o
+
+<img  alt="image" src="https://github.com/user-attachments/assets/533744f9-3f78-4a11-84cd-362844c6e1a5" />
+
+
 - [(69) DEWALT 4200 PSI 4.0 GPM Direct Drive Pressure Washer Review DXPW4240 - YouTube](https://www.youtube.com/watch?v=1BGUfz07HZk)
+![image](http://i.ytimg.com/vi/gsiZKRKnkb0/sddefault.jpg)
+
+
 
 *** 
 - https://www.amazon.com/Pressure-Washer-Commercial-Driveways-Furniture/dp/B0FHF3S2NB/ref=sr_1_12_sspa?crid=3B4Z79Q0R21XR&dib=eyJ2IjoiMSJ9.ZTqqh-5TWJ6aatUArqyJmDErRAak9XcsQcC0xf12kS22By1uXC0enIe73IkvAcOvR0JiJAMEd5DwppCZte9d_gU45dY9mvTk6CWArv-SFG-5kOUul0u4COE9EgPuhlWELawBenCWqMhgYC_YubX1cTmHzS6bAgbDXZ-ubGOwmRXzQ0OR5GHkqWxcY0aeJ-Cv7OXEpOkLlN1IzeAsCqfn_6Id2anqaG3yEGAtcJ_LhdiKrElZl4nfwjrU4QMZsfVndOSB4FbbYVREyvyHmmipInUhVoMNBd1_P3ur0U_gROY.wfn_DPGihk538WKFrGc2YzJ7HfYjsHy552CbE1OZ680&dib_tag=se&keywords=pressure+washer&qid=1758139106&s=hi&sprefix=pressure+washer,tools,179&sr=1-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1
