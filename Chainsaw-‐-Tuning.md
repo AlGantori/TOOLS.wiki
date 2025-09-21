@@ -16,8 +16,5 @@
 ![image](http://i.ytimg.com/vi/JOI293d8XUg/sddefault.jpg)
 - https://www.youtube.com/watch?v=JOI293d8XUg
 
-*** 
-## 
-![image](http://i.ytimg.com/vi/7YrA3QEIFnE/sddefault.jpg)
-- https://www.youtube.com/watch?v=7YrA3QEIFnE
+
 
