@@ -38,6 +38,8 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/fc7f22f9-8846-48a2-aa21-fb969c782094" />
 
+<img alt="image" src="https://github.com/user-attachments/assets/66506717-f397-430c-adef-c5bbfce514ba" />
+
 
 ***
 - https://www.homedepot.com/p/DEWALT-4400-PSI-4-0-GPM-Cold-Water-Gas-Pressure-Washer-DXPW61377/327866159
